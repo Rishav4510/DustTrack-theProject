@@ -1,4 +1,4 @@
-# CI/CD pipeline
+## CI/CD pipeline
 
 GitHub Actions builds and releases; **Argo CD** (inside the cluster) deploys. This is a **GitOps / pull** model: CI never applies
 the application to Kubernetes, it only writes the new image tag to Git. Argo CD details: [GITOPS_ARGOCD.md](GITOPS_ARGOCD.md).
